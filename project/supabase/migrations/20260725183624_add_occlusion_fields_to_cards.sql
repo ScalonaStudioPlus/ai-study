@@ -1,0 +1,2 @@
+ALTER TABLE cards ADD COLUMN IF NOT EXISTS occlusion_image TEXT;
+ALTER TABLE cards ADD COLUMN IF NOT EXISTS occlusion_masks JSONB DEFAULT '[]';
